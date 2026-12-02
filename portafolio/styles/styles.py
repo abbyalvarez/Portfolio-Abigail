@@ -1,8 +1,14 @@
 from enum import Enum
 import reflex as rx
 
-MAX_WIDTH = "900px"
+MAX_WIDTH = "960px"
 IMAGE_HEIGHT = "200px"
+
+ACCENT_PINK = "#ec4899"
+ACCENT_PINK_HOVER = "#db2777"
+BG_DARK = "#0b0b10"
+SURFACE_DARK = "#12121a"
+BORDER_DARK = "#232330"
 
 
 class EmSize(Enum):
@@ -24,7 +30,12 @@ STYLESHEETS = [
 ]
 
 BASE_STYLE = {
+    "background_color": BG_DARK,
+    "color": "#f4f4f6",
     rx.button: {
         "--cursor-button": "pointer"
+    },
+    rx.divider: {
+        "border_color": BORDER_DARK
     }
 }

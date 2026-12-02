@@ -1,128 +1,191 @@
 {
-    "title": "Thomas A. Anderson (Neo) | Portafolio",
-    "description": "Soy Neo, posiblemente el mejor programador de la historia.",
-    "image": "/avatar.jpg",
-    "avatar": "/avatar.jpg",
-    "name": "Thomas A. Anderson (Neo)",
-    "skill": "Programador, hacker y el Elegido",
-    "location": "Matrix y el mundo real",
-    "media": {
-        "email": "neo@metacortex.com",
-        "cv": "/data/cv.pdf",
-        "github": "https://github.com/thomasanderson",
-        "likedin": "https://linkedin.com/in/thomasanderson"
+  "title": "Abigail Alvarez | Portafolio",
+  "description": "Desarrolladora Web Junior y programadora backend en Java.",
+  "image": "/avatarabby.jpg",
+  "avatar": "/avatarabby.jpg",
+  "name": "Abigail Alvarez",
+  "skill": "Desarrolladora Web Junior / Programadora Backend (Java)",
+  "location": "Madrid, España",
+  "media": {
+    "email": "abigailalvarez958@ejemplo.com",
+    "cv": "/data/CV_Abigail_Alvarez.pdf",
+    "github": "https://github.com/abbyalvarez",
+    "likedin": "https://www.linkedin.com/in/abigail-%C3%A1lvarez-77b707280/"
+  },
+  "about": "Técnica Superior en Desarrollo de Aplicaciones Web y Técnica en Sistemas Microinformáticos y Redes. Tengo una sólida base en Java, programación orientada a objetos, APIs REST, arquitectura MVC y bases de datos relacionales, y he trabajado con Docker en entornos de desarrollo. Soy proactiva, me gusta trabajar en equipo y tengo muchas ganas de empezar mi etapa profesional.",
+  "technologies": [
+    {
+      "icon": "devicon-java-plain",
+      "name": "Java"
     },
-    "about": "Soy un programador inquieto con una doble vida, ya que trabajo en una prestigiosa empresa de software pero también he cometido todos los crímenes informáticos que existen. Tengo la sensación de que nada es lo que parece ser.",
-    "technologies": [
+    {
+      "icon": "devicon-spring-plain",
+      "name": "Spring Boot"
+    },
+    {
+      "icon": "devicon-hibernate-plain",
+      "name": "Hibernate"
+    },
+    {
+      "icon": "devicon-maven-plain",
+      "name": "Maven"
+    },
+    {
+      "icon": "devicon-angularjs-plain",
+      "name": "Angular"
+    },
+    {
+      "icon": "devicon-javascript-plain",
+      "name": "JavaScript"
+    },
+    {
+      "icon": "devicon-html5-plain",
+      "name": "HTML5"
+    },
+    {
+      "icon": "devicon-css3-plain",
+      "name": "CSS3"
+    },
+    {
+      "icon": "devicon-bootstrap-plain",
+      "name": "Bootstrap"
+    },
+    {
+      "icon": "devicon-tailwindcss-original",
+      "name": "Tailwind CSS"
+    },
+    {
+      "icon": "devicon-php-plain",
+      "name": "PHP"
+    },
+    {
+      "icon": "devicon-python-plain",
+      "name": "Python"
+    },
+    {
+      "icon": "devicon-mysql-plain",
+      "name": "MySQL"
+    },
+    {
+      "icon": "devicon-postgresql-plain",
+      "name": "PostgreSQL"
+    },
+    {
+      "icon": "devicon-docker-plain",
+      "name": "Docker"
+    },
+    {
+      "icon": "devicon-tomcat-line",
+      "name": "Apache Tomcat"
+    },
+    {
+      "icon": "devicon-git-plain",
+      "name": "Git"
+    },
+    {
+      "icon": "devicon-github-original",
+      "name": "GitHub"
+    },
+    {
+      "icon": "devicon-linux-plain",
+      "name": "Linux"
+    },
+    {
+      "icon": "devicon-vscode-plain",
+      "name": "VS Code"
+    },
+    {
+      "icon": "devicon-eclipse-plain",
+      "name": "Eclipse"
+    }
+  ],
+  "experience": [
+    {
+      "icon": "terminal",
+      "title": "Artifact Consulting",
+      "subtitle": "Desarrolladora Web Junior (FCT)",
+      "description": "Desarrollo y mantenimiento de aplicaciones web en un entorno profesional real: servicios backend con Java y Spring Boot, bases de datos SQL y MySQL, despliegue en Apache Tomcat, frontend con Angular, JavaScript y CSS3, entornos con Docker y trabajo con ramas en Git.",
+      "technologies": [
         {
-            "icon": "devicon-devicon-plain",
-            "name": "Binario"
+          "icon": "devicon-java-plain",
+          "name": "Java"
         },
         {
-            "icon": "devicon-devicon-plain",
-            "name": "Ensamblador"
+          "icon": "devicon-spring-plain",
+          "name": "Spring Boot"
         },
         {
-            "icon": "devicon-devicon-plain",
-            "name": "COBOL"
+          "icon": "devicon-angularjs-plain",
+          "name": "Angular"
         },
         {
-            "icon": "devicon-c-plain",
-            "name": "C"
+          "icon": "devicon-mysql-plain",
+          "name": "MySQL"
         },
         {
-            "icon": "devicon-python-plain",
-            "name": "Python"
+          "icon": "devicon-tomcat-line",
+          "name": "Apache Tomcat"
+        },
+        {
+          "icon": "devicon-docker-plain",
+          "name": "Docker"
+        },
+        {
+          "icon": "devicon-git-plain",
+          "name": "Git"
         }
-    ],
-    "experience": [
+      ],
+      "date": "mar. 2026 - jun. 2026"
+    },
+    {
+      "icon": "gem",
+      "title": "Joyerías Mira Mira S.L.",
+      "subtitle": "Dependienta",
+      "description": "Atención personalizada al cliente, gestión de inventario y resolución de incidencias con comunicación fluida y orientación al servicio.",
+      "date": "oct. 2026 - nov. 2026"
+    }
+  ],
+  "projects": [
+    {
+      "icon": "shopping-cart",
+      "title": "TrabajoVentas",
+      "subtitle": "Aplicación web de ventas en equipo",
+      "description": "Proyecto en equipo con sistema de login, gestión de sesiones y cookies.",
+      "technologies": [
         {
-            "icon": "terminal",
-            "title": "Metacortex",
-            "subtitle": "Programador",
-            "description": "Programo software respetable desde un cubículo.",
-            "date": "1999"
+          "icon": "devicon-php-plain",
+          "name": "PHP"
         },
         {
-            "icon": "rabbit",
-            "title": "Nebuchadnezzar",
-            "subtitle": "El Elegido",
-            "description": "Me encargo de salvar el mundo.",
-            "date": "1999 - Actualidad"
+          "icon": "devicon-mysql-plain",
+          "name": "MySQL"
         }
-    ],
-    "projects": [
-        {
-            "icon": "bar-chart-4",
-            "title": "Software random",
-            "subtitle": "Software propiedad de Metacortex",
-            "description": "Herramienta para hacer rico a otras personas.",
-            "technologies": [
-                {
-                    "icon": "devicon-python-plain",
-                    "name": "Python"
-                },
-                {
-                    "icon": "devicon-django-plain",
-                    "name": "Django"
-                }
-            ],
-            "image": "/project_1.jpg",
-            "url": "https://matrix.fandom.com/wiki/MetaCortex",
-            "github": "https://github.com/thomasanderson"
-        },
-        {
-            "icon": "bug-off",
-            "title": "Hackeo Matrix",
-            "subtitle": "Mi obra maestra",
-            "description": "Migración del Matrix al mundo real y hackeo del sistema ficticio para salvar a la humanidad.",
-            "technologies": [
-                {
-                    "icon": "devicon-devicon-plain",
-                    "name": "Binario"
-                }
-            ],
-            "image": "/project_2.jpg",
-            "url": "https://matrix.fandom.com/wiki/Wiki",
-            "github": "https://github.com/thomasanderson"
-        }
-    ],
-    "training": [
-        {
-            "icon": "backpack",
-            "title": "Central West Junior High",
-            "subtitle": "Una escuela",
-            "description": "Aprendí cosas.",
-            "date": "Indeterminado",
-            "certificate": "https://en.wikipedia.org/wiki/Neo_(The_Matrix)"
-        },
-        {
-            "icon": "graduation-cap",
-            "title": "Owen Patterson High",
-            "subtitle": "Otra escuela",
-            "description": "Aprendí más cosas.",
-            "date": "Indeterminado",
-            "certificate": "https://en.wikipedia.org/wiki/Neo_(The_Matrix)"
-        }
-    ],
-    "extras": [
-        {
-            "image": "/extra_1.jpg",
-            "title": "The Matrix",
-            "description": "Aparecí en esta película.",
-            "url": "https://en.wikipedia.org/wiki/The_Matrix"
-        },
-        {
-            "image": "/extra_2.jpg",
-            "title": "The Matrix Reloaded",
-            "description": "Y en esta otra.",
-            "url": "https://en.wikipedia.org/wiki/The_Matrix_Reloaded"
-        },
-        {
-            "image": "/extra_3.jpg",
-            "title": "The Matrix Revolutions",
-            "description": "Y en esta más.",
-            "url": "https://en.wikipedia.org/wiki/The_Matrix_Revolutions"
-        }
-    ]
+      ],
+      "github": "https://github.com/abbyalvarez/TrabajoVentas"
+    },
+    {
+      "icon": "wrench",
+      "title": "Gamity",
+      "subtitle": "Aplicación matching de videojuegos",
+      "description": "Gamity es una plataforma web diseñada para conectar jugadores de cualquier tipo tanto competitivo como casual. El objetivo es facilitar la interacion de personas con los mismos gustos y divertirse jugando casualmente o apoyarse para lograr sus metas competitivamente.",
+      "github": "https://github.com/abbyalvarez/Gamity-TFG"
+    }
+  ],
+  "training": [
+    {
+      "icon": "graduation-cap",
+      "title": "IES Juan de la Cierva",
+      "subtitle": "Técnico Superior en Desarrollo de Aplicaciones Web (DAW)",
+      "description": "Java, Spring Boot, APIs REST, arquitectura MVC, bases de datos, Angular, Docker y control de versiones.",
+      "date": "2023 - 2026"
+    },
+    {
+      "icon": "backpack",
+      "title": "Instituto La Salle",
+      "subtitle": "Técnico en Sistemas Microinformáticos y Redes (SMR)",
+      "description": "Instalación y configuración de sistemas, redes locales y entornos de desarrollo.",
+      "date": "2021 - 2023"
+    }
+  ],
+  "extras": []
 }

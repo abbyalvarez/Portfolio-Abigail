@@ -1,8 +1,8 @@
 {
     "title": "Título",
     "description": "Descripción",
-    "image": "/favicon.ico",
-    "avatar": "/favicon.ico",
+    "image": "favicon.ico",
+    "avatar": "favicon.ico",
     "name": "Nombre",
     "skill": "Habilidad principal",
     "location": "Localización",

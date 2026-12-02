@@ -13,18 +13,17 @@ DATA = data.data
 
 def index() -> rx.Component:
     return rx.center(
-        # rx.theme_panel(),
         rx.vstack(
             header(DATA),
-            about(DATA.about),
+            rx.box(about(DATA.about), id="sobre-mi", width="100%"),
             rx.divider(),
-            tech_stack(DATA.technologies),
-            info("Experiencia", DATA.experience),
-            info("Proyectos", DATA.projects),
-            info("Formación", DATA.training),
-            extra(DATA.extras),
+            rx.box(tech_stack(DATA.technologies), id="tecnologias", width="100%"),
+            rx.box(info("Experiencia", DATA.experience), id="experiencia", width="100%"),
+            rx.box(info("Proyectos", DATA.projects), id="proyectos", width="100%"),
+            rx.box(info("Formación", DATA.training), id="formacion", width="100%"),
+            rx.box(extra(DATA.extras), id="extras", width="100%"),
             rx.divider(),
-            footer(DATA.media),
+            rx.box(footer(DATA.media), id="contacto", width="100%"),
             spacing=Size.MEDIUM.value,
             padding_x=EmSize.MEDIUM.value,
             padding_y=EmSize.BIG.value,
@@ -39,8 +38,9 @@ app = rx.App(
     style=BASE_STYLE,
     theme=rx.theme(
         appearance="dark",
-        accent_color="grass",
-        radius="full"
+        accent_color="pink",
+        gray_color="slate",
+        radius="medium",
     )
 )
 
